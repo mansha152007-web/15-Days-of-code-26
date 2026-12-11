@@ -111,3 +111,9 @@ DAY-14: continued learning bit manupulation<br>gave contest on codechef(couldn't
 
 DAY-15:[maximum gap]https://leetcode.com/problems/maximum-gap/description/<br>https://leetcode.com/submissions/detail/2055671745/<br>[third maximum no.]https://leetcode.com/problems/third-maximum-number/description/<br>https://leetcode.com/submissions/detail/2055771763/<br>[find all duplicates in an array]https://leetcode.com/problems/find-all-duplicates-in-an-array/description/<br>https://leetcode.com/problems/find-all-duplicates-in-an-array/submissions/2055779241/<br>[next greater element]https://leetcode.com/problems/next-greater-element-i/description/<br>https://leetcode.com/submissions/detail/2055841484/
 
+PHASE-3:WEB DEVLOPMENT and CONTESTS
+
+DAY-1: revised html  + gave contest on leetcode[https://leetcode.com/contest/biweekly-contest-197/]
+DAY-2: revised css 
+DAY-3: started javascript + gave contest on codechef [Monday munch DSA challenge] [https://www.codechef.com/DSAMONDAY032]
+DAY-4: continued learning JS + gave contest on codechef[https://www.codechef.com/START268D]
