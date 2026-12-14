@@ -113,7 +113,8 @@ DAY-15:[maximum gap]https://leetcode.com/problems/maximum-gap/description/<br>ht
 
 PHASE-3:WEB DEVLOPMENT and CONTESTS
 
-DAY-1: revised html  + gave contest on leetcode[https://leetcode.com/contest/biweekly-contest-197/]
-DAY-2: revised css 
-DAY-3: started javascript + gave contest on codechef [Monday munch DSA challenge] [https://www.codechef.com/DSAMONDAY032]
-DAY-4: continued learning JS + gave contest on codechef[https://www.codechef.com/START268D]
+DAY-1: revised html  + gave contest on leetcode[https://leetcode.com/contest/biweekly-contest-197/]<br>
+DAY-2: revised css <br>
+DAY-3: started javascript + gave contest on codechef [Monday munch DSA challenge] [https://www.codechef.com/DSAMONDAY032]<br>
+DAY-4: continued learning JS + gave contest on codechef[https://www.codechef.com/START268D]<br>
+DAY-5: continued with JS<br>
