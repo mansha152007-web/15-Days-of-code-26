@@ -119,3 +119,4 @@ DAY-3: started javascript + gave contest on codechef [Monday munch DSA challenge
 DAY-4: continued learning JS + gave contest on codechef[https://www.codechef.com/START268D]<br>
 DAY-5: continued with JS<br>
 DAY-6:gave contest on codechef[Monday munch DSA challenge] [https://www.codechef.com/DSAMONDAY033]
+DAY-7: JS+ Attempted leetcode weekly contest[virtually][https://leetcode.com/problems/longest-subsequence-with-prime-differences-i/description/][https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/]
